@@ -13,19 +13,21 @@ Almost all UI elements are registered in sync. sync.render(\<ui-name\>, function
 ## Sync
 
 ### Helpers
+`
 render
 newApp
 updateApp
 update
 rebuildApp
 replaceApps
-
+`
 ### Instancing
-
+`
 dummyObj
 obj
-
-
+`
+### Value Referencing
+`
 newValue
 modifier
 removeModifier
@@ -34,9 +36,10 @@ modified
 val
 unModified
 rawVal
-
+`
 
 ### Macros
+`
 executeQuery
 context
 process
@@ -47,8 +50,9 @@ eval
 evalDice
 defaultContext
 traverse
-
+`
 ### Sync Object
+`
 addApp(DomID) 
 id()
 removeApp(DomID)
@@ -58,5 +62,5 @@ listen
 _apps
 _lid
 _uid
-
+`
 ## Blah blah
