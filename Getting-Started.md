@@ -30,17 +30,17 @@ Calls the sync object to update all dom elements linked to it. This will fire an
 ## Instancing
 ### sync.dummyObj()
 
-{
-  _lid,
-  _uid,
-  _apps[],
-  listen{}, // List of "Listening" functions that execute when the object is updated or sync'd
-  addApp([JQuery Object] app),
-  update([Object] newData*), 
-  sync(), // doesn't run a console command 
-  removeApp([JQuery Object]),
-  id(),
-}
+`{`
+  `_lid,`
+  `_uid,`
+  `_apps[],`
+  `listen{}, // List of "Listening" functions that execute when the object is updated or sync'd`
+  `addApp([JQuery Object] app),`
+  `update([Object] newData*), `
+  `sync(), // doesn't run a console command `
+  `removeApp([JQuery Object]),`
+  `id(),`
+`}`
 
 
 ### obj
