@@ -1,4 +1,4 @@
-### Getting Started
+# Getting Started
 
 ## Overview
 GM Forge runs on a custom built library 'framework' know as 'sync'.
