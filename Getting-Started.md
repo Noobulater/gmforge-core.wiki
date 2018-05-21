@@ -13,78 +13,100 @@ Almost all UI elements are registered in sync. sync.render(\<ui-name\>, function
 ## Sync
 
 ### Helpers
-render
+render(<String> Key, <Function> RenderFunction*)
 
-newApp
+Returns or registers the function saved under the 'Key' argument. 
 
-updateApp
 
-update
+sync.newApp(<String> UI-Name, <Object> Obj*, <Object> Scope*)
 
-rebuildApp
 
-replaceApps
+sync.updateApp(<JQuery Selector> App, <Object> Obj)
+
+Updates a specific 'app' using the Obj value as its sync object
+
+
+sync.update(<Object> ReplaceData*)
+
+Calls the sync object to update all dom elements linked to it. This will fire any functions registered under the 'listen' field of the sync object.
 
 ### Instancing
-dummyObj
+sync.dummyObj()
+
+{
+  _lid,
+  _uid,
+  _apps[],
+  listen{}, // List of "Listening" functions that execute when the object is updated or sync'd
+  addApp(<JQuery Object> app),
+  update(<Object> newData*), 
+  sync(), // doesn't run a console command 
+  removeApp(<JQuery Object>),
+  id(),
+}
+
 
 obj
 
+{
+  _lid,
+  _uid,
+  _apps[],
+  listen{}, // List of "Listening" functions that execute when the object is updated or sync'd
+  addApp(<JQuery Object> app),
+  update(<Object> newData*), 
+  sync(<String> Command*), 
+  removeApp(<JQuery Object>),
+  id(), 
+}
+
 ### Value Referencing
-newValue
+sync.newValue(<String> Name*, <Any> Value*, <Number> min*, <Number> max*, <Object> Modifiers*)
 
-modifier
+{
+  name,
+  current,
+  min, 
+  max, 
+  modifiers{},
+}
 
-removeModifier
 
-clamped
+sync.modifier(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
 
-modified
 
-val
 
-unModified
+sync.removeModifier(<Object> Reference Object, <String> ModKey)
 
-rawVal
+sync.clamped(<Object> Reference Object)
+
+sync.modified(<Object> Reference Object, <String> ModKey)
+
+sync.val(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
+
+sync.unModified(<Object> Reference Object, <String> ModKey)
+
+sync.rawVal(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
 
 ### Macros
-executeQuery
+sync.executeQuery
 
-context
+sync.context
 
-process
+sync.process
 
-keySearch
+sync.keySearch
 
-reduce
+sync.reduce
 
-result
+sync.result
 
-eval
+sync.eval
 
-evalDice
+sync.evalDice
 
-defaultContext
+sync.defaultContext
 
-traverse
-
-### Sync Object
-addApp(DomID)
-
-id()
-
-removeApp(DomID)
-
-sync(Command)
-
-update()
-
-listen
-
-_apps
-
-_lid
-
-_uid
+sync.traverse
 
 ## Blah blah
