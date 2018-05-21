@@ -129,5 +129,3 @@ Calls the sync object to update all dom elements linked to it. This will fire an
 ### sync.defaultContext
 
 ### sync.traverse
-
-## Blah blah
