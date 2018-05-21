@@ -7,26 +7,26 @@ Sync works like so.
 
 You first instance a 'sync' object, using sync.obj() or sync.dummyObj().
 
-Almost all UI elements are registered in sync. sync.render(\<ui-name\>, function(\<sync obj\>, \<dom element\>, \<scope object\>));
+Almost all UI elements are registered in sync. sync.render(\[ui-name\], function(\[sync obj\], \[dom element\], \[scope object\]));
 
 
 ## Sync
 
 ### Helpers
-render(<String> Key, <Function> RenderFunction*)
+render([String] Key, [Function] RenderFunction*)
 
 Returns or registers the function saved under the 'Key' argument. 
 
 
-sync.newApp(<String> UI-Name, <Object> Obj*, <Object> Scope*)
+sync.newApp([String] UI-Name, [Object] Obj*, [Object] Scope*)
 
 
-sync.updateApp(<JQuery Selector> App, <Object> Obj)
+sync.updateApp([JQuery Selector] App, [Object] Obj)
 
 Updates a specific 'app' using the Obj value as its sync object
 
 
-sync.update(<Object> ReplaceData*)
+sync.update([Object] ReplaceData*)
 
 Calls the sync object to update all dom elements linked to it. This will fire any functions registered under the 'listen' field of the sync object.
 
@@ -38,10 +38,10 @@ sync.dummyObj()
   _uid,
   _apps[],
   listen{}, // List of "Listening" functions that execute when the object is updated or sync'd
-  addApp(<JQuery Object> app),
-  update(<Object> newData*), 
+  addApp([JQuery Object] app),
+  update([Object] newData*), 
   sync(), // doesn't run a console command 
-  removeApp(<JQuery Object>),
+  removeApp([JQuery Object]),
   id(),
 }
 
@@ -53,15 +53,15 @@ obj
   _uid,
   _apps[],
   listen{}, // List of "Listening" functions that execute when the object is updated or sync'd
-  addApp(<JQuery Object> app),
-  update(<Object> newData*), 
-  sync(<String> Command*), 
-  removeApp(<JQuery Object>),
+  addApp([JQuery Object] app),
+  update([Object] newData*), 
+  sync([String] Command*), 
+  removeApp([JQuery Object]),
   id(), 
 }
 
 ### Value Referencing
-sync.newValue(<String> Name*, <Any> Value*, <Number> min*, <Number> max*, <Object> Modifiers*)
+sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Object] Modifiers*)
 
 {
   name,
@@ -72,21 +72,21 @@ sync.newValue(<String> Name*, <Any> Value*, <Number> min*, <Number> max*, <Objec
 }
 
 
-sync.modifier(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
+sync.modifier([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
 
 
-sync.removeModifier(<Object> Reference Object, <String> ModKey)
+sync.removeModifier([Object] Reference Object, [String] ModKey)
 
-sync.clamped(<Object> Reference Object)
+sync.clamped([Object] Reference Object)
 
-sync.modified(<Object> Reference Object, <String> ModKey)
+sync.modified([Object] Reference Object, [String] ModKey)
 
-sync.val(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
+sync.val([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
-sync.unModified(<Object> Reference Object, <String> ModKey)
+sync.unModified([Object] Reference Object, [String] ModKey)
 
-sync.rawVal(<Object> Reference Object, <String> ModKey, <Any> NewValue*)
+sync.rawVal([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
 ### Macros
 sync.executeQuery
