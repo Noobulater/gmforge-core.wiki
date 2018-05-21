@@ -13,25 +13,24 @@ Almost all UI elements are registered in sync. sync.render(\[ui-name\], function
 ## Sync
 
 ### Helpers
-render([String] Key, [Function] RenderFunction*)
+####sync.render([String] Key, [Function] RenderFunction*)
 
 Returns or registers the function saved under the 'Key' argument. 
 
+####sync.newApp([String] UI-Name, [Object] Obj*, [Object] Scope*)
 
-sync.newApp([String] UI-Name, [Object] Obj*, [Object] Scope*)
 
-
-sync.updateApp([JQuery Selector] App, [Object] Obj)
+####sync.updateApp([JQuery Selector] App, [Object] Obj)
 
 Updates a specific 'app' using the Obj value as its sync object
 
 
-sync.update([Object] ReplaceData*)
+####sync.update([Object] ReplaceData*)
 
 Calls the sync object to update all dom elements linked to it. This will fire any functions registered under the 'listen' field of the sync object.
 
 ### Instancing
-sync.dummyObj()
+####sync.dummyObj()
 
 {
   _lid,
@@ -46,7 +45,7 @@ sync.dummyObj()
 }
 
 
-obj
+####obj
 
 {
   _lid,
@@ -61,7 +60,7 @@ obj
 }
 
 ### Value Referencing
-sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Object] Modifiers*)
+####sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Object] Modifiers*)
 
 {
   name,
@@ -72,41 +71,41 @@ sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Objec
 }
 
 
-sync.modifier([Object] Reference Object, [String] ModKey, [Any] NewValue*)
+####sync.modifier([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
 
 
-sync.removeModifier([Object] Reference Object, [String] ModKey)
+####sync.removeModifier([Object] Reference Object, [String] ModKey)
 
-sync.clamped([Object] Reference Object)
+####sync.clamped([Object] Reference Object)
 
-sync.modified([Object] Reference Object, [String] ModKey)
+####sync.modified([Object] Reference Object, [String] ModKey)
 
-sync.val([Object] Reference Object, [String] ModKey, [Any] NewValue*)
+####sync.val([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
-sync.unModified([Object] Reference Object, [String] ModKey)
+####sync.unModified([Object] Reference Object, [String] ModKey)
 
-sync.rawVal([Object] Reference Object, [String] ModKey, [Any] NewValue*)
+####sync.rawVal([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
 ### Macros
-sync.executeQuery
+####sync.executeQuery
 
-sync.context
+####sync.context
 
-sync.process
+####sync.process
 
-sync.keySearch
+####sync.keySearch
 
-sync.reduce
+####sync.reduce
 
-sync.result
+####sync.result
 
-sync.eval
+####sync.eval
 
-sync.evalDice
+####sync.evalDice
 
-sync.defaultContext
+####sync.defaultContext
 
-sync.traverse
+####sync.traverse
 
 ## Blah blah
