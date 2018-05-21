@@ -1,6 +1,4 @@
-# Getting Started
-
-## Overview
+# Overview
 GM Forge runs on a custom built library 'framework' know as 'sync'.
 
 Sync works like so.
@@ -10,9 +8,9 @@ You first instance a 'sync' object, using sync.obj() or sync.dummyObj().
 Almost all UI elements are registered in sync. sync.render(\[ui-name\], function(\[sync obj\], \[dom element\], \[scope object\]));
 
 
-## Sync
+# Sync
 
-### Helpers
+## Helpers
 ###sync.render([String] Key, [Function] RenderFunction*)
 
 Returns or registers the function saved under the 'Key' argument. 
@@ -29,7 +27,7 @@ Updates a specific 'app' using the Obj value as its sync object
 
 Calls the sync object to update all dom elements linked to it. This will fire any functions registered under the 'listen' field of the sync object.
 
-### Instancing
+## Instancing
 ###sync.dummyObj()
 
 {
@@ -59,7 +57,7 @@ Calls the sync object to update all dom elements linked to it. This will fire an
   id(), 
 }
 
-### Value Referencing
+## Value Referencing
 ###sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Object] Modifiers*)
 
 {
@@ -87,7 +85,7 @@ Calls the sync object to update all dom elements linked to it. This will fire an
 
 ###sync.rawVal([Object] Reference Object, [String] ModKey, [Any] NewValue*)
 
-### Macros
+## Macros
 ###sync.executeQuery
 
 ###sync.context
