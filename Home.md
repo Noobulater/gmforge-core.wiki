@@ -80,6 +80,7 @@ Calls the sync object to update all dom elements linked to it. This will fire an
 ### sync.newValue([String] Name*, [Any] Value*, [Number] min*, [Number] max*, [Object] Modifiers*)
 
 {
+
   name,
 
   current,
@@ -129,3 +130,8 @@ Calls the sync object to update all dom elements linked to it. This will fire an
 ### sync.defaultContext
 
 ### sync.traverse
+
+# Game
+
+
+# BoardApi.pix
