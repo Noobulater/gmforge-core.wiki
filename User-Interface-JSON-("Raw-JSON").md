@@ -204,4 +204,98 @@ value : [Macro]
       }
     ]
   }
+}
+```
+
+### Examples of Click
+
+Execute an Action
+```
+{
+  "classes": "fit-x flexmiddle white bold hover2 spadding outlinebottom",
+  "value": "@c.%dataTarget%",
+  "click": {
+    "action": "Stat Test",
+    "msg": "tested @c.%dataTarget%.name",
+    "options": {
+      "threshold": "@c.%dataTarget%"
+    }
+  }
+}
+```
+
+### Example of Talent List
+
+```
+{
+  "classes": "flexcolumn lrmargin",
+  "style": {
+    "white-space": "normal"
+  },
+  "display": [
+    {
+      "target": "talents",
+      "style": {
+        "overflow-y": "auto",
+        "overflow-x": "visible"
+      },
+      "datalist": {
+        "classes": "flexrow flexbetween",
+        "display": [
+          {
+            "classes": "link flex",
+            "style": {
+              "font-family": "Nodesto Caps Condensed",
+              "font-size": "1.4em"
+            },
+            "title": "@%dataTarget%",
+            "name": "",
+            "target": "%dataTarget%",
+            "value": "@c.%dataTarget%.name",
+            "click": {
+              "view": "talents"
+            }
+          },
+          {
+            "classes": "flexmiddle",
+            "name": "",
+            "target": "%dataTarget%",
+            "link": "edit",
+            "click": {
+              "edit": "talents"
+            }
+          },
+          {
+            "classes": "flexmiddle destroy",
+            "name": "",
+            "link": "trash",
+            "click": {
+              "delete": true,
+              "target": "%dataTarget%"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "classes": "flexrow flexmiddle",
+      "display": [
+        {
+          "classes": "bold",
+          "name": "New Feature"
+        },
+        {
+          "classes": "bold flexmiddle create",
+          "style": {
+            "cursor": "pointer"
+          },
+          "icon": "plus",
+          "click": {
+            "create": "talents"
+          }
+        }
+      ]
+    }
+  ]
+}
 ```
