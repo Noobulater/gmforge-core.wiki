@@ -5,29 +5,29 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 
 {
 
-    style : [Object] ,
+    style : [Object]
 
-    classes :  [String],
+    classes :  [String]
 
-    hint : [String],
+    hint : [String]
 
-    title : [Macro],
+    title : [Macro]
 
-    tabs : [Object],
+    tabs : [Object]
 
-    scrl : [String],
+    scrl : [String]
 
-    datalist : [Object],
+    datalist : [Object]
 
-    click : [Object or String],
+    click : [Object or String]
 
-    ui : [String],
+    ui : [String]
 
-    target : [String],
+    target : [String]
 
-    edit : [Object],
+    edit : [Object]
 
-    name : [Macro],
+    name : [Macro]
 
     value  : [Macro]
 
