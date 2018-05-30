@@ -32,176 +32,176 @@ value : [Macro]
 ## Example of Datalist
 
 ```
+{
+  "classes": "flexrow flexaround",
+  "target": "stats",
+  "datalist": {
+    "classes": "flexcolumn flexmiddle outline smooth",
+    "display": [
+      {
+        "classes": "flexrow flexaround",
+        "style": {
+          "min-width": "60px"
+        },
+        "display": [
           {
-            "classes": "flexrow flexaround",
-            "target": "stats",
-            "datalist": {
-              "classes": "flexcolumn flexmiddle outline smooth",
-              "display": [
-                {
-                  "classes": "flexrow flexaround",
+            "classes": "inactive bold flex flexmiddle subtitle subtitle outlinebottom lrpadding",
+            "display": [
+              {
+                "cond": "(@c.counters.exhaustion>(@c.%dataTarget%/10)f)?(0):(1)",
+                "classes": "flexmiddle inactive",
+                "name": "",
+                "target": "%dataTarget%",
+                "edit": {
+                  "classes": "flexmiddle line middle",
                   "style": {
-                    "min-width": "60px"
+                    "width": "24px",
+                    "border": "none"
                   },
-                  "display": [
-                    {
-                      "classes": "inactive bold flex flexmiddle subtitle subtitle outlinebottom lrpadding",
-                      "display": [
-                        {
-                          "cond": "(@c.counters.exhaustion>(@c.%dataTarget%/10)f)?(0):(1)",
-                          "classes": "flexmiddle inactive",
-                          "name": "",
-                          "target": "%dataTarget%",
-                          "edit": {
-                            "classes": "flexmiddle line middle",
-                            "style": {
-                              "width": "24px",
-                              "border": "none"
-                            },
-                            "raw": true
-                          }
-                        },
-                        {
-                          "cond": "(@c.counters.exhaustion>(@c.%dataTarget%/10)f)?(1):(0)",
-                          "title": "Exhausted",
-                          "classes": "flexmiddle inactive destroy",
-                          "name": "",
-                          "target": "%dataTarget%",
-                          "edit": {
-                            "classes": "flexmiddle line middle",
-                            "style": {
-                              "width": "24px",
-                              "border": "none"
-                            },
-                            "raw": true
-                          }
-                        },
-                        {
-                          "value": "("
-                        },
-                        {
-                          "cond": "@c.counters.nn%dataKey%.name!=null",
-                          "name": "",
-                          "target": "counters.nn%dataKey%",
-                          "edit": {
-                            "classes": "flexmiddle line bold subtitle",
-                            "style": {
-                              "width": "16px",
-                              "text-align": "center"
-                            },
-                            "raw": true
-                          }
-                        },
-                        {
-                          "value": ")"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "classes": "fit-x flexmiddle white bold hover2 spadding outlinebottom",
-                  "value": "@c.%dataTarget%",
-                  "click": {
-                    "action": "Stat Test",
-                    "msg": "tested @c.%dataTarget%.name",
-                    "options": {
-                      "threshold": "@c.%dataTarget%"
-                    }
-                  }
-                },
-                {
-                  "classes": "flexrow flexmiddle",
-                  "display": [
-                    {
-                      "title": "Rank 1",
-                      "target": "%dataTarget%",
-                      "ui": "ui_checkbox",
-                      "scope": {
-                        "saveInto": "%dataTarget%.modifiers.rank",
-                        "cond": "@c.%dataTarget%.modifiers.rank>=5",
-                        "checked": "5",
-                        "unchecked": "0",
-                        "style": {
-                          "width": "10px",
-                          "height": "10px"
-                        }
-                      }
-                    },
-                    {
-                      "title": "Rank 2",
-                      "target": "%dataTarget%",
-                      "ui": "ui_checkbox",
-                      "scope": {
-                        "saveInto": "%dataTarget%.modifiers.rank",
-                        "cond": "@c.%dataTarget%.modifiers.rank>=10",
-                        "checked": "10",
-                        "unchecked": "5",
-                        "style": {
-                          "width": "10px",
-                          "height": "10px"
-                        }
-                      }
-                    },
-                    {
-                      "title": "Rank 3",
-                      "target": "%dataTarget%",
-                      "ui": "ui_checkbox",
-                      "scope": {
-                        "saveInto": "%dataTarget%.modifiers.rank",
-                        "cond": "@c.%dataTarget%.modifiers.rank>=15",
-                        "checked": "15",
-                        "unchecked": "10",
-                        "style": {
-                          "width": "10px",
-                          "height": "10px"
-                        }
-                      }
-                    },
-                    {
-                      "title": "Rank 4",
-                      "target": "%dataTarget%",
-                      "ui": "ui_checkbox",
-                      "scope": {
-                        "saveInto": "%dataTarget%.modifiers.rank",
-                        "cond": "@c.%dataTarget%.modifiers.rank>=20",
-                        "checked": "20",
-                        "unchecked": "15",
-                        "style": {
-                          "width": "10px",
-                          "height": "10px"
-                        }
-                      }
-                    },
-                    {
-                      "title": "Rank 5",
-                      "target": "%dataTarget%",
-                      "ui": "ui_checkbox",
-                      "scope": {
-                        "saveInto": "%dataTarget%.modifiers.rank",
-                        "cond": "@c.%dataTarget%.modifiers.rank>=25",
-                        "checked": "25",
-                        "unchecked": "20",
-                        "style": {
-                          "width": "10px",
-                          "height": "10px"
-                        }
-                      }
-                    }
-                  ]
-                },
-                {
-                  "classes": "bold fit-x",
-                  "ui": "ui_link",
-                  "scope": {
-                    "name": "%dataKey%",
-                    "click": "ui_modifiers",
-                    "lookup": "%dataTarget%",
-                    "attr": {
-                      "modsOnly": true
-                    }
-                  }
+                  "raw": true
                 }
-              ]
+              },
+              {
+                "cond": "(@c.counters.exhaustion>(@c.%dataTarget%/10)f)?(1):(0)",
+                "title": "Exhausted",
+                "classes": "flexmiddle inactive destroy",
+                "name": "",
+                "target": "%dataTarget%",
+                "edit": {
+                  "classes": "flexmiddle line middle",
+                  "style": {
+                    "width": "24px",
+                    "border": "none"
+                  },
+                  "raw": true
+                }
+              },
+              {
+                "value": "("
+              },
+              {
+                "cond": "@c.counters.nn%dataKey%.name!=null",
+                "name": "",
+                "target": "counters.nn%dataKey%",
+                "edit": {
+                  "classes": "flexmiddle line bold subtitle",
+                  "style": {
+                    "width": "16px",
+                    "text-align": "center"
+                  },
+                  "raw": true
+                }
+              },
+              {
+                "value": ")"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "fit-x flexmiddle white bold hover2 spadding outlinebottom",
+        "value": "@c.%dataTarget%",
+        "click": {
+          "action": "Stat Test",
+          "msg": "tested @c.%dataTarget%.name",
+          "options": {
+            "threshold": "@c.%dataTarget%"
+          }
+        }
+      },
+      {
+        "classes": "flexrow flexmiddle",
+        "display": [
+          {
+            "title": "Rank 1",
+            "target": "%dataTarget%",
+            "ui": "ui_checkbox",
+            "scope": {
+              "saveInto": "%dataTarget%.modifiers.rank",
+              "cond": "@c.%dataTarget%.modifiers.rank>=5",
+              "checked": "5",
+              "unchecked": "0",
+              "style": {
+                "width": "10px",
+                "height": "10px"
+              }
             }
+          },
+          {
+            "title": "Rank 2",
+            "target": "%dataTarget%",
+            "ui": "ui_checkbox",
+            "scope": {
+              "saveInto": "%dataTarget%.modifiers.rank",
+              "cond": "@c.%dataTarget%.modifiers.rank>=10",
+              "checked": "10",
+              "unchecked": "5",
+              "style": {
+                "width": "10px",
+                "height": "10px"
+              }
+            }
+          },
+          {
+            "title": "Rank 3",
+            "target": "%dataTarget%",
+            "ui": "ui_checkbox",
+            "scope": {
+              "saveInto": "%dataTarget%.modifiers.rank",
+              "cond": "@c.%dataTarget%.modifiers.rank>=15",
+              "checked": "15",
+              "unchecked": "10",
+              "style": {
+                "width": "10px",
+                "height": "10px"
+              }
+            }
+          },
+          {
+            "title": "Rank 4",
+            "target": "%dataTarget%",
+            "ui": "ui_checkbox",
+            "scope": {
+              "saveInto": "%dataTarget%.modifiers.rank",
+              "cond": "@c.%dataTarget%.modifiers.rank>=20",
+              "checked": "20",
+              "unchecked": "15",
+              "style": {
+                "width": "10px",
+                "height": "10px"
+              }
+            }
+          },
+          {
+            "title": "Rank 5",
+            "target": "%dataTarget%",
+            "ui": "ui_checkbox",
+            "scope": {
+              "saveInto": "%dataTarget%.modifiers.rank",
+              "cond": "@c.%dataTarget%.modifiers.rank>=25",
+              "checked": "25",
+              "unchecked": "20",
+              "style": {
+                "width": "10px",
+                "height": "10px"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "classes": "bold fit-x",
+        "ui": "ui_link",
+        "scope": {
+          "name": "%dataKey%",
+          "click": "ui_modifiers",
+          "lookup": "%dataTarget%",
+          "attr": {
+            "modsOnly": true
+          }
+        }
+      }
+    ]
+  }
 ```
