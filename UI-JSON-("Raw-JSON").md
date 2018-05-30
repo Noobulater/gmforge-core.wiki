@@ -46,6 +46,9 @@ A way of labeling each DOM element with a value
 ### cond : [Macro] 
 A macro that determines if this will display
 
+### passContext : [Boolean]
+Exposes the context to the UI element, used in dice Displays
+
 ## Example of Datalist
 
 ```
