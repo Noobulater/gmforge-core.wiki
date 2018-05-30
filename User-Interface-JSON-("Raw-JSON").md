@@ -3,9 +3,6 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 
 ## "ui_processUI" Structure
 
-{
-
-
 style : [Object]
 
 classes :  [String]
@@ -31,6 +28,3 @@ edit : [Object]
 name : [Macro]
 
 value : [Macro]
-
-
-}
