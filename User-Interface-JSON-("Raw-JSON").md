@@ -23,7 +23,7 @@ tabs : [Object]
 
 An Object representing the tabs and tab options of a Dom Element
 
-scrl : [String]
+### scrl : [String]
 
 A tracker key for the scroll bar of this element (otherwise it will jump to the top every update)
 
