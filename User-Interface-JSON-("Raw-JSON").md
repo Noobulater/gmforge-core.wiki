@@ -5,6 +5,7 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 
 {
 
+
     style : [Object]
 
     classes :  [String]
@@ -30,5 +31,6 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
     name : [Macro]
 
     value  : [Macro]
+
 
 }
