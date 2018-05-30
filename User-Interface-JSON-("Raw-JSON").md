@@ -3,23 +3,23 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 
 ## "ui_processUI" Structure
 
-style : [Object]
+### style : [Object]
 
 A key-value pair of CSS styling that can be applied manually to each dom element
 
-classes :  [String]
+### classes :  [String]
 
 The CSS Classes that are attached to this DOM element
 
-hint : [String]
+### hint : [String]
 
 The hover text (not evaluated as macro)
 
-title : [Macro]
+### title : [Macro]
 
 Hover text (evaluated as macro)
 
-tabs : [Object]
+### tabs : [Object]
 
 An Object representing the tabs and tab options of a Dom Element
 
@@ -27,16 +27,16 @@ An Object representing the tabs and tab options of a Dom Element
 
 A tracker key for the scroll bar of this element (otherwise it will jump to the top every update)
 
-datalist : [Object]
+### datalist : [Object]
 
 A way of looping through a data object and generating UI for each key (Default key is %dataTarget% and %dataKey%) 
 ex. looping through an inventory and creating an item dom element for each one
 
-click : [Object or String]
+### click : [Object or String]
 
 An object that can execute more complicated commands such as applying calculations, opening popups, or rolling actions
   
-ui : [String]
+### ui : [String]
 
 A UI element to display, must be paired with the 'target' field
 
