@@ -4,30 +4,47 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 ## "ui_processUI" Structure
 
 style : [Object]
+A key-value pair of CSS styling that can be applied manually to each dom element
 
 classes :  [String]
+The CSS Classes that are attached to this DOM element
 
 hint : [String]
+The hover text (not evaluated as macro)
 
 title : [Macro]
+Hover text (evaluated as macro)
 
 tabs : [Object]
+An Object representing the tabs and tab options of a Dom Element
 
 scrl : [String]
+A tracker key for the scroll bar of this element (otherwise it will jump to the top every update)
 
 datalist : [Object]
+A way of looping through a data object and generating UI for each key (Default key is %dataTarget% and %dataKey%) 
+ex. looping through an inventory and creating an item dom element for each one
 
 click : [Object or String]
-
+An object that can execute more complicated commands such as applying calculations, opening popups, or rolling actions
+  
 ui : [String]
+A UI element to display, must be paired with the 'target' field
 
 target : [String]
+The data attribute to reference for this DOM Element
 
 edit : [Object]
+Creates an editing field for the 'target' field of this DOM Element
 
 name : [Macro]
+A way of labeling each DOM element with a header
 
 value : [Macro]
+A way of labeling each DOM element with a value
+
+cond : [Macro] 
+A macro that determines if this will display
 
 ## Example of Datalist
 
