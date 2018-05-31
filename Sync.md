@@ -1,6 +1,11 @@
 # Sync
 
+You first instance a 'sync' object, using sync.obj() or sync.dummyObj().
+
+Almost all UI elements are registered in sync. sync.render(\[ui-name\], function(\[sync obj\], \[dom element\], \[scope object\]));
+
 ## Helpers
+
 ### sync.render([String] Key, [Function] RenderFunction*)
 
 Returns or registers the function saved under the 'Key' argument. 
