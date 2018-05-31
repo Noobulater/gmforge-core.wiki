@@ -8,6 +8,37 @@ A key-value pair of CSS styling that can be applied manually to each dom element
 
 ### classes :  [String]
 The CSS Classes that are attached to this DOM element
+```
+flexrow
+flexcolumn
+flex
+flex2
+flex3
+flexmiddle
+flexaround
+flexbetween
+
+scroll-y
+scroll-x
+
+hover
+hover2
+hover3
+
+highlight
+
+outline
+smooth
+
+spadding
+padding
+lpadding
+
+smargin
+margin
+lmargin
+```
+
 
 ### hint : [String]
 The hover text (not evaluated as macro)
