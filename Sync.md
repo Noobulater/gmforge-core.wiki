@@ -1,6 +1,6 @@
 You first instance a 'sync' object, using sync.obj() or sync.dummyObj().
 
-Almost all UI elements are registered in sync. sync.render(\[ui-name\], function(\[sync obj\], \[dom element\], \[scope object\]));
+Almost all UI elements are registered in sync. sync.render([String] ui-name, function([sync obj], [JQuery element], [scope object]));
 
 ## Helpers
 
