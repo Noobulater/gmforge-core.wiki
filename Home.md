@@ -1,4 +1,7 @@
 # Overview
+GM Forge's is a nodejs server wrapped in electron, and uses JQuery for its front end display.
+
+
 GM Forge runs on a custom built library 'framework' know as 'sync'.
 
 Sync works like so.
