@@ -1,5 +1,9 @@
-# Initialize (initData)
+# How to add a hook
 
-# DrawWindow (popup, options, contentElement)
+hook.add("CallBackName", "This Hook Name", [function]);
 
-# OnDropCharacter  (char, app, scope, dataTransfer)
+## Initialize (initData)
+
+## DrawWindow (popup, options, contentElement)
+
+## OnDropCharacter  (char, app, scope, dataTransfer)
