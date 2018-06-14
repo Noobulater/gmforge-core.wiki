@@ -13,8 +13,7 @@ Almost all UI elements are registered in sync. sync.render(\[ui-name\], function
 
 ## Code Examples
 
-Character Importer Skeleton
-
+### Character Importer Skeleton
 ```
 sync.render("ui_heroImport", function(obj, app, scope) {
 	var div = $("<div>");
@@ -68,8 +67,7 @@ game.components.push({
 }); // first action is the default)
 ```
 
-Popup Color Prompt
-
+### Popup Color Prompt
 ```
   var primaryCol = sync.render("ui_colorPicker")(obj, app, {
     hideColor : true,
@@ -94,7 +92,7 @@ Popup Color Prompt
 
 ```
 
-Popup File Prompt
+### Popup File Prompt
 ```
   var imgList = sync.render("ui_filePicker")(obj, app, {
     filter : "js",
@@ -133,8 +131,7 @@ Popup File Prompt
 
 ```
 
-
-Popup Asset Prompt
+### Popup Asset Prompt
 ```
   var content = sync.render("ui_assetPicker")(obj, app, {
     rights : "Visible",
@@ -169,7 +166,7 @@ Popup Asset Prompt
   }, content);
 ```
 
-Prompt Example
+### Prompt Example
 ```
       ui_prompt({
         target : $(this),
