@@ -31,8 +31,20 @@ sync.render("ui_heroImport", function(obj, app, scope) {
 			reader.onload = function(e2) {
 				var rawText = e2.target.result;
 				console.log(rawText);
+
+
+
+
+
 				// parse XML to JSON
 				// xmlToJson($.parseXML(rawText));
+
+
+
+                                // PUT IMPORTING CODE HERE, WRITE CHANGES TO newCharacter
+
+
+
 				var newCharacter = duplicate(game.templates.character || {});
 				runCommand("createCharacter", newCharacter);
 			}
