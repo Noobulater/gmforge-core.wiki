@@ -6,6 +6,10 @@ GM Forge uses a structured JSON file to display character sheets! This JSON file
 ### style : [Object]
 A key-value pair of CSS styling that can be applied manually to each dom element
 
+```
+{[CSS Key] : [CSS Value]},
+```
+
 ### classes :  [String]
 The CSS Classes that are attached to this DOM element
 ```
