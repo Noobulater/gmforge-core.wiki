@@ -25,3 +25,8 @@ Popup Asset Prompt
 
 ## Tutorials
 
+Making a "Programmed" Character Sheet
+
+Creating a new Resource Type
+
+Creating a new Map Event Type
