@@ -62,15 +62,21 @@ ex. looping through an inventory and creating an item dom element for each one
 
 ### click : [Object or String]
 An object that can execute more complicated commands such as applying calculations, opening popups, or rolling actions
-  
+```
+{
+  action : [String], // Action "Identifier" that gets executed, only works with templated actions
+  calc : [Object], // a list of {target : [String], eq : [Macro], cond : [Macro]}, objects that get applied to the sheet
+}
+```
+
 ### ui : [String]
-A UI element to display, must be paired with the 'target' field
+A UI element to display, usually is paired with a 'target' field. This is how you hook into your own "sync.render" calls
 
 ### target : [String]
-The data attribute to reference for this DOM Element
+The data attribute to reference for this DOM Element. By default the dom element is `Name : Current Value / Max Value`
 
 ### edit : [Object]
-Creates an editing field for the 'target' field of this DOM Element
+Creates an editing field for the 'target' field of this DOM Element.
 
 ### name : [Macro]
 A way of labeling each DOM element with a header
