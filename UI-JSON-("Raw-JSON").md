@@ -65,7 +65,7 @@ An object that can execute more complicated commands such as applying calculatio
 ```
 {
   action : [String], // Action "Identifier" that gets executed, only works with templated actions
-  calc : [Object], // a list of {target : [String], eq : [Macro], cond : [Macro]}, objects that get applied to the sheet
+  calc : [Array], // a list of {target : [String], eq : [Macro], cond : [Macro]}, objects that get applied to the sheet
 }
 ```
 
