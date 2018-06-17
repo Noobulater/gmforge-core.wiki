@@ -10,6 +10,21 @@ You first instance a 'sync' object, using sync.obj() or sync.dummyObj().
 
 Almost all UI elements are registered in sync. sync.render(\[ui-name\], function(\[sync obj\], \[dom element\], \[scope object\]));
 
+## Global Helpers
+
+Duplicate([Object]) 
+Deep copies data
+
+ui_popOut([Object] Options, [Jquery] Content)
+
+ui_prompt([Object] Options)
+
+ui_dropMenu([Jquery] Dom Target, [Array] Option List, [Object] Options)
+
+genInput([Object] Options)
+
+genIcon([String] Icon, [String] Title)
+
 
 ## Tutorials
 
