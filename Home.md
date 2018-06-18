@@ -12,7 +12,7 @@ Almost all UI elements are registered in sync. sync.render(\[ui-name\], function
 
 ## Global Helpers
 
-Duplicate([Object]) 
+duplicate([Object]) 
 Deep copies data
 
 ui_popOut([Object] Options, [Jquery] Content)
