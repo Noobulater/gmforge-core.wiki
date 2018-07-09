@@ -20,10 +20,14 @@ In addition, you can manually invoke this function by calling `sync.render("ui_m
 The `sync` object works as follows
 
 1. Instance a `sync` object with `sync.obj()`
-2. Assign data to `sync.obj()` by assigning the `data` field of the object (var newObj = sync.obj(); newObj.data = {})
+2. Assign data to `sync.obj()` by assigning the `data` field of the object (`var newObj = sync.obj(); newObj.data = {};`)
 3. Instance a new application by instancing one with `sync.newApp("ui_myNewInterface")` and append it to something in the DOM (`var myNewApp = sync.newApp("ui_myNewInterface").appendTo(body)`)
-4. Attach the new app by using `newObj.addApp(myNewApp)`
+4. Attach the new app by using `newObj.addApp(myNewApp)` which will automatically build a version of the UI
+
+If you need to refresh all apps that are attached to `newObj` you can use the helper method `newObj.update()` or if you are networking changes to an existing asset, you can use `newObj.sync("updateAsset");`
+
 
 ## The Game Object
 
-There is a global `game` object in GM Forge, which stores all your game related data such as assets, compendiums, music, chat log and more. This game object 
+There is a global `game` object in GM Forge, which stores all your game related data such as assets, compendiums, music, chat log and more. This game object is broken down as follows
+
