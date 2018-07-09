@@ -3,7 +3,7 @@ GM Forge is written in Javascript, which makes it pretty easy to extend and work
 
 In this tutorial there will be snippets included for doing some basic things with your own code. 
 
-## What is `sync`? 
+# What is `sync`? 
 
 Sync is a custom library built in GM Forge to provide an easy way to update multiple UI at once to reflect changes to a common data object (so for instance, you change the "name" field on a character sheet, and want it to be updated automatically to multiple places at once).
 
@@ -29,7 +29,7 @@ The `sync` object works as follows
 If you need to refresh all apps that are attached to `newObj` you can use the helper method `newObj.update()` or if you are networking changes to an existing asset, you can use `newObj.sync("updateAsset");`
 
 
-## The Game Object
+# The Game Object
 
 There is a global `game` object in GM Forge, which stores all your game related data such as assets, compendiums, music, chat log and more. This game object is broken down as follows
 
@@ -68,7 +68,7 @@ Game Structure
 
 A list of callbacks for custom networked commands (used for mods)
 
-## The `util` Object
+# The `util` Object
 
 The Util object contains a bunch of helper methods and saved data you might want to manipulate as a modder. By manipulating the `util` object you can change things such as
 
@@ -78,7 +78,7 @@ The Util object contains a bunch of helper methods and saved data you might want
 
 `util.events` a list of events that can be selected on a token to token basis (under events and triggers)
 
-## Global `Helper` functions
+# Global `Helper` functions
 
 `getPlayerCharacter([String] UserID*)`
 Returns the asset if applicable, or returns an empty object `{}` if nothing is found. 
