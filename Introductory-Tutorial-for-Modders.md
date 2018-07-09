@@ -99,3 +99,18 @@ Returns true if the user has this level of access, and returns false otherwise
 Duplicates any object and returns a deep copied object
 
 
+# Making a popup
+
+`ui_popOut([Object] Options, [JQuery] Content)`
+
+```
+var imgList = $("<div>");
+
+var pop = ui_popOut({
+  target : $(this),
+  prompt : true,
+  id : "icons-picker",
+  align : "top",
+  style : {"width" : assetTypes["filePicker"].width, "height" : assetTypes["filePicker"].height}
+}, imgList);
+```
