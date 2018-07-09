@@ -9,7 +9,7 @@ To create new user interface that works with sync, You must first register funct
 
 `sync.render("ui_myNewInterface", function(obj, app, scope){
 
-  return $("<div>");
+  return $("\<div\>");
 
 });` 
 
