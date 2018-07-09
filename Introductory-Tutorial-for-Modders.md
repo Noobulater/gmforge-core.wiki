@@ -35,26 +35,26 @@ There is a global `game` object in GM Forge, which stores all your game related 
 
 A list of Local Objects used only by the client, useful for making temporary popup apps that preserve state.
 
-`game.players` [Sync Obj] 
+### `game.players` [Sync Obj] 
 
 List of active players, if they are in here they are currently connected
 
-`game.config` [Sync Obj] 
+### `game.config` [Sync Obj] 
 
 Synchronized configuration options (and asset organization)
 
-`game.entities` [Sync Obj]
+### `game.entities` [Sync Obj]
 
 An Object of Sync Objects per Asset in GM Forge
 
-`game.components` [Array] 
+### `game.components` [Array] 
 
 List of Independent Mod popups (in the options/mods menu)
 
-`game.templates` [Object] 
+### `game.templates` [Object] 
 
 Game Structure
 
-`game.commands`[Object] 
+### `game.commands`[Object] 
 
 A list of callbacks for custom networked commands (used for mods)
