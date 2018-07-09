@@ -33,3 +33,14 @@ Making a "Programmed" Character Sheet
 Creating a new Resource Type
 
 Creating a new Map Event Type
+
+
+# Hooks
+
+hook.add("CallBackName", "This Hook Name", [function]);
+
+### Initialize (initData)
+
+### DrawWindow (popup, options, contentElement)
+
+### OnDropCharacter  (char, app, scope, dataTransfer)
