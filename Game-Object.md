@@ -12,9 +12,6 @@ Synchronized configuration options (and asset organization)
 ### entities : [Sync Obj]
 An Object of Sync Objects per Asset in GM Forge
 
-### events : [Sync Obj] 
-A list of Dice Roll Events that have preserved context and the original equations
-
 ### components : [Array] 
 List of Mods
 
