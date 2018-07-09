@@ -13,7 +13,7 @@ Synchronized configuration options (and asset organization)
 An Object of Sync Objects per Asset in GM Forge
 
 ### components : [Array] 
-List of Mods
+List of Independent Mod popups (in the options/mods menu)
 
 ### templates : [Object] 
 Game Structure
