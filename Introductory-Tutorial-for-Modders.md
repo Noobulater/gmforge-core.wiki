@@ -31,9 +31,15 @@ If you need to refresh all apps that are attached to `newObj` you can use the he
 
 There is a global `game` object in GM Forge, which stores all your game related data such as assets, compendiums, music, chat log and more. This game object is broken down as follows
 
-`game.locals` [Object] 
+### `game.locals` [Object] 
 
 A list of Local Objects used only by the client, useful for making temporary popup apps that preserve state.
+
+notable `game.locals` objects
+
+`games.locals["workshop"]` The object that stores your compendiums
+`games.locals["gameList"]` The Array of all installed mod systems
+
 
 ### `game.players` [Sync Obj] 
 
