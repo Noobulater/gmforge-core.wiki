@@ -8,7 +8,9 @@ Sync is a custom library built in gmforge to provide an easy way to update multi
 To create new user interface that works with sync, You must first register function calls that will return a JQuery object. You can register a new `ui callback` by writing 
 
 `sync.render("ui_myNewInterface", function(obj, app, scope){
+
   return $("<div>");
+
 });` 
 
 then you can create a new application that uses this saved UI by calling `sync.newApp("ui_myNewInterface")` which also returns a JQuery Object with a unique `id` attribute. 
