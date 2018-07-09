@@ -57,4 +57,4 @@ Game Structure
 
 `game.commands`[Object] 
 
-A list of callbacks for custom commands (used for mods)
+A list of callbacks for custom networked commands (used for mods)
