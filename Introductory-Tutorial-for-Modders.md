@@ -116,25 +116,29 @@ var pop = ui_popOut({
 ```
 
 # Making a prompt
-
+`ui_popOut([Object] Options)`
 ```
 ui_prompt({
   target : stampList,
   inputs : {"Name" : ""},
   click : function(ev, inputs){
     if (inputs["Name"].val() && inputs["Name"].val().trim()) {
-      obj.target[scope.selected].sheets[inputs["Name"].val().trim()] = {
-        p : 0,
-        gW : 32,
-        gH : 32,
-        i : imgVal,
-        w : img[0].naturalWidth,
-        h : img[0].naturalHeight,
-        nW : img[0].naturalWidth,
-        nH : img[0].naturalHeight
-      };
-      obj.update();
+
     }
   }
 });
+```
+
+# Making a dropdown
+`ui_dropMenu([[JQuery] Parent, [Array] List, [Object] Options)`
+```
+var actionList = [];
+actionList.push({
+  name : "De-select targets",
+  click : function(ev, ui) {
+    util.unSelectTargets();
+  }
+});
+
+var pop = ui_dropMenu($("body"), actionList, {id : "dice-action"});
 ```
