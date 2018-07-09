@@ -71,6 +71,10 @@ Synchronized configuration options (and asset organization)
 
 An Object of Sync Objects per Asset in GM Forge.
 
+### `game.state` [Sync Obj]
+
+An Object that controls the combat, tabs and weather settings for the game
+
 ### `game.components` [Array] 
 
 List of Independent Mod popups (in the options/mods menu)
