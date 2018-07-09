@@ -27,6 +27,10 @@ The `sync` object works as follows
 If you need to refresh all apps that are attached to `newObj` you can use the helper method `newObj.update()` or if you are networking changes to an existing asset, you can use `newObj.sync("updateAsset");`
 
 
+
+
+
+
 ## The Game Object
 
 There is a global `game` object in GM Forge, which stores all your game related data such as assets, compendiums, music, chat log and more. This game object is broken down as follows
@@ -38,6 +42,7 @@ A list of Local Objects used only by the client, useful for making temporary pop
 notable `game.locals` objects
 
 `games.locals["workshop"]` The object that stores your compendiums
+
 `games.locals["gameList"]` The Array of all installed mod systems
 
 
