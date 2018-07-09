@@ -28,6 +28,21 @@ The `sync` object works as follows
 
 If you need to refresh all apps that are attached to `newObj` you can use the helper method `newObj.update()` or if you are networking changes to an existing asset, you can use `newObj.sync("updateAsset");`
 
+### Code example
+
+```
+var newObj = sync.obj();
+newObj.data = duplicate(game.templates.character);
+
+var content = sync.newApp("ui_characterSummary");
+newObj.addApp(content);
+
+var popOut = ui_popOut({
+  target: $("body"),
+  id: "char-summary",
+}, content);
+```
+
 
 # The Game Object
 
