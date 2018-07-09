@@ -3,7 +3,7 @@ GM Forge is written in Javascript, which makes it pretty easy to extend and work
 
 ## What is `sync`? 
 
-Sync is a custom library built in gmforge to provide an easy way to update multiple UI at once to reflect changes to a common data object (so for instance, you change the "name" field on a character sheet, and want it to be updated automatically to multiple places at once).
+Sync is a custom library built in GM Forge to provide an easy way to update multiple UI at once to reflect changes to a common data object (so for instance, you change the "name" field on a character sheet, and want it to be updated automatically to multiple places at once).
 
 To create new user interface that works with sync, You must first register function calls that will return a JQuery object. You can register a new `ui callback` by writing 
 
