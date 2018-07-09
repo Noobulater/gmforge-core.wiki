@@ -1,7 +1,7 @@
 # Overview
 GM Forge is written in Javascript, which makes it pretty easy to extend and work on. You will need to be familiar with [JQuery](https://jquery.com/) at the very least to begin modding in GM Forge. 
 
-In this tutorial there will be snippets included for doing some basic things with your own code. 
+In this tutorial there will be snippets included for doing some basic things with your own code. If you ever want to see the ugly internals, just open up `public/bin/core.js`
 
 # What is `sync`? 
 
