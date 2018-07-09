@@ -107,10 +107,34 @@ Duplicates any object and returns a deep copied object
 var imgList = $("<div>");
 
 var pop = ui_popOut({
-  target : $(this),
+  target : $("body"),
   prompt : true,
   id : "icons-picker",
   align : "top",
   style : {"width" : assetTypes["filePicker"].width, "height" : assetTypes["filePicker"].height}
 }, imgList);
+```
+
+# Making a prompt
+
+```
+              ui_prompt({
+                target : stampList,
+                inputs : {"Name" : ""},
+                click : function(ev, inputs){
+                  if (inputs["Name"].val() && inputs["Name"].val().trim()) {
+                    obj.target[scope.selected].sheets[inputs["Name"].val().trim()] = {
+                      p : 0,
+                      gW : 32,
+                      gH : 32,
+                      i : imgVal,
+                      w : img[0].naturalWidth,
+                      h : img[0].naturalHeight,
+                      nW : img[0].naturalWidth,
+                      nH : img[0].naturalHeight
+                    };
+                    obj.update();
+                  }
+                }
+              });
 ```
