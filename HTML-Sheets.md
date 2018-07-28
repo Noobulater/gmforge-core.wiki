@@ -101,3 +101,28 @@ Looping is pretty straight forward and currently only allows you to iterate on a
         </div>
       </loop>
 ```
+
+# Click Logic
+
+## Chat Commands
+```html
+<chat text='I am a scary beast' flavor='Said the scary beast'>
+```
+
+## Rolling Dice
+
+```html
+<chat roll='d20'>
+```
+
+## Changing Attributes
+
+```html
+<setAttr>
+```
+
+## Affecting Targets
+
+```html
+<effect>
+```
