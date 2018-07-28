@@ -14,11 +14,11 @@ A bank is a "keyed" list, meaning you can reference the list using keys directly
 
 ex 
 `
-  \<bank class='flex scroll-y' summary-tab="Skills" scroll-save="sum-skill-scroll" target='skills'>
-    \<div class='flexrow flexbetween subtitle'>
+  \<bank class='flex scroll-y' summary-tab="Skills" scroll-save="sum-skill-scroll" target='skills'\>
+    \<div class='flexrow flexbetween subtitle'\>
       \<input class='line flex lrmargin' target='skills.%index%.info.name'/>
       
-      \<select class='inactive middle smooth subtitle' target='skills.%index%.stat'>
+      \<select class='inactive middle smooth subtitle' target='skills.%index%.stat'\>
         \<option>WS</option>
         \<option>BS</option>
         \<option>S</option>
