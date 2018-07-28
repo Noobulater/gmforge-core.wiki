@@ -104,6 +104,8 @@ Looping is pretty straight forward and currently only allows you to iterate on a
 
 # Click Logic
 
+If you wrap some HTML in `\<click\>` elements, the parent of this element becomes a clickable button, one that can be used to do a variety of actions
+
 ## Chat Commands
 ```html
 <chat text='I am a scary beast' flavor='Said the scary beast'>
@@ -125,4 +127,11 @@ Looping is pretty straight forward and currently only allows you to iterate on a
 
 ```html
 <effect>
+```
+
+## Custom Chat Displays
+```html
+<display>
+  EMBED YOUR CHAT HTML HERE
+</display>
 ```
