@@ -13,30 +13,30 @@ If you want to inject saved HTML that exists on your actor/element, use `travers
 A bank is a "keyed" list, meaning you can reference the list using keys directly. (ex. `c.skills.history`). Any HTML you make under this element will be iterated and created for each valid key in the bank. 
 
 ex 
-`
-  \<bank class='flex scroll-y' summary-tab="Skills" scroll-save="sum-skill-scroll" target='skills'\>
-    \<div class='flexrow flexbetween subtitle'\>
-      \<input class='line flex lrmargin' target='skills.%index%.info.name'/>
+```html
+  <bank class='flex scroll-y' summary-tab="Skills" scroll-save="sum-skill-scroll" target='skills'>
+    <div class='flexrow flexbetween subtitle'>
+      <input class='line flex lrmargin' target='skills.%index%.info.name'/>
       
-      \<select class='inactive middle smooth subtitle' target='skills.%index%.stat'\>
-        \<option>WS</option>
-        \<option>BS</option>
-        \<option>S</option>
-        \<option>T</option>
-        \<option>Ag</option>
-        \<option>Int</option>
-        \<option>Per</option>
-        \<option>WP</option>
-        \<option>Fel</option>
-      \</select>
-    \</div>
-  \</bank>
-`
+      <select class='inactive middle smooth subtitle' target='skills.%index%.stat'>
+        <option>WS</option>
+        <option>BS</option>
+        <option>S</option>
+        <option>T</option>
+        <option>Ag</option>
+        <option>Int</option>
+        <option>Per</option>
+        <option>WP</option>
+        <option>Fel</option>
+      </select>
+    </div>
+  </bank>
+```
 
 ## Lists
 A list is simply an array, and can be used to manage things like inventory or spellbooks. It also uses it's child HTML to display each element within the list
 
-`
+```
   <list target='inventory' summary-tab="Gear" scroll-save="sum-inv-scroll" class='scroll-y subtitle alttext' style='max-height : 150px; color : rgb(235,225,210); background : radial-gradient(rgb(77, 42, 22), rgb(42, 21, 14));'>
     <div style='max-width : 260px' class='flexcolumn flex outlinebottom'>
       <div class='flexrow'> 
@@ -68,4 +68,4 @@ A list is simply an array, and can be used to manage things like inventory or sp
       </div>
     </div>
   </list>
-`
+```
