@@ -36,7 +36,7 @@ ex
 ## Lists
 A list is simply an array, and can be used to manage things like inventory or spellbooks. It also uses it's child HTML to display each element within the list
 
-```
+```html
   <list target='inventory' summary-tab="Gear" scroll-save="sum-inv-scroll" class='scroll-y subtitle alttext' style='max-height : 150px; color : rgb(235,225,210); background : radial-gradient(rgb(77, 42, 22), rgb(42, 21, 14));'>
     <div style='max-width : 260px' class='flexcolumn flex outlinebottom'>
       <div class='flexrow'> 
