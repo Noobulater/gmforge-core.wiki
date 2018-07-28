@@ -77,3 +77,24 @@ A list is simply an array, and can be used to manage things like inventory or sp
     </div>
   </list>
 ```
+
+## Looping
+Looping is pretty straight forward and currently only allows you to iterate on a number
+
+```html
+      <div class='flexrow flexbetween'>
+        <b> Wounds eval{(@wounds < 0)?("(Critical)"):((@wounds < @c.counters.wounds.max)?(((@c.counters.wounds.max - @wounds) <= (#:T*2))?("(Light)"):("(Heavy)")):(""))} </b> 
+        <text>
+          <input target="counters.wounds" style='width : 20px; border-color:transparent;' class='line middle'/> / 
+          <input target="counters.wounds" field="max" style='width : 20px; border-color:transparent;' class='line middle'/> 
+        </text>
+      </div>
+      <loop class='flexrow flexbetween flexwrap' count="@c.counters.wounds.max">
+        <div class='flex flexcolumn'>
+          <div cond="eval{%index% < @wounds && (@c.counters.wounds.max - @wounds) <= (#:T*2)}" class='spadding flex outline smooth' style='background : rgb(45, 136, 45);'></div>
+          <div cond="eval{%index% < @wounds && (@c.counters.wounds.max - @wounds) > (#:T*2)}" class='spadding flex outline smooth' style='background : rgb(170, 110, 57);'></div>
+          <div cond="eval{%index% < @wounds*-1 && @wounds < 0}" class='spadding flex outline smooth' style='background : rgb(170, 57, 57);'></div>
+          <div cond="eval{%index% >= ((@wounds)_0 - (@wounds)|0)}" class='spadding flex outline smooth'></div>
+        </div>
+      </loop>
+```
