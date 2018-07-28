@@ -104,7 +104,7 @@ Looping is pretty straight forward and currently only allows you to iterate on a
 
 # Click Logic
 
-If you wrap some HTML in `\<click\>` elements, the parent of this element becomes a clickable button, one that can be used to do a variety of actions
+If you wrap some HTML in `<click>` elements, the parent of this element becomes a clickable button, one that can be used to do a variety of actions
 
 ## Chat Commands
 ```html
