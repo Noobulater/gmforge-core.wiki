@@ -1,5 +1,8 @@
 HTML Sheets allow you to create an interactive sheets using HTML code directly, with a couple of features and elements added to make hooking into GM Forge easy. 
 
+# Condition Attributes
+If you want to conditionally display a field or section, simply add a `cond='eval{}'` attribute to your DOM element, then insert a macro to determine whether or not it should display
+
 # Eval/Traverse
 If you want to evaluate a macro, you can simply wrap the macro in 
 `eval{\<macro here\>}`
