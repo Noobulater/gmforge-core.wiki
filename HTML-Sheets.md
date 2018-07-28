@@ -12,6 +12,10 @@ If you want to inject saved HTML that exists on your actor/element, use `travers
 ## Bank
 A bank is a "keyed" list, meaning you can reference the list using keys directly. (ex. `c.skills.history`). Any HTML you make under this element will be iterated and created for each valid key in the bank. 
 
+%index% will be replaced with the current `key` being used
+
+%path% will give you a path to use that can be used with traverse and eval
+
 ex 
 ```html
   <bank class='flex scroll-y' summary-tab="Skills" scroll-save="sum-skill-scroll" target='skills'>
@@ -35,6 +39,10 @@ ex
 
 ## Lists
 A list is simply an array, and can be used to manage things like inventory or spellbooks. It also uses it's child HTML to display each element within the list
+
+%index% will be replaced with the current `key` being used
+
+%path% will give you a path to use that can be used with traverse and eval
 
 ```html
   <list target='inventory' summary-tab="Gear" scroll-save="sum-inv-scroll" class='scroll-y subtitle alttext' style='max-height : 150px; color : rgb(235,225,210); background : radial-gradient(rgb(77, 42, 22), rgb(42, 21, 14));'>
